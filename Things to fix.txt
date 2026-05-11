@@ -1,0 +1,2 @@
+prompt : 
+also fix the qr generation feature if you need any help you can access this other project graphify-out get an overview how to deal with it but make it specifically for this project based only don't get influenced by the other project and try to make this one like that just understand the topic like research "E:\Projects\PythonAuto Typer 2.0\graphify-out" here is given the path of that folder 
