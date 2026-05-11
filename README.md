@@ -139,12 +139,30 @@ Neural Bridge implements a tokenized authentication layer. Every mobile session 
 
 ---
 
-## 📝 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
 ---
 
-<p align="center">
-  Built with ⚡ by <b>Antigravity</b>
-</p>
+## 🚀 Advanced Capabilities
+
+### 🛰️ Neural Bridge Protocol
+The core of the system is a high-bandwidth WebSocket tunnel that utilizes binary framing for minimal overhead. Unlike standard HTTP requests, the Neural Bridge Protocol maintains an "Always-On" state, allowing for:
+*   **Sub-10ms Latency**: Near-instant response from mobile input to physical keystroke.
+*   **Bidirectional Heartbeats**: Continuous health checks ensure the engine is ready to receive commands.
+*   **Auto-Recovery**: If the Wi-Fi connection flickers, the protocol automatically re-synchronizes the typing buffer.
+
+### 📱 Dynamic Device Management
+Security is handled through a multi-layered pairing system:
+*   **Ephemeral QR Tokens**: Pairing tokens are regenerated every session and tied to the host's LAN IP.
+*   **Persistent Trust Nodes**: Once paired, devices are stored in a secure local state, allowing for "Zero-Click" reconnection in future sessions.
+*   **Multi-Device Orchestration**: Support for multiple controllers tracking a single engine, perfect for collaborative environments.
+
+### ⚙️ Telemetry & Monitoring Engine
+The system doesn't just type; it monitors. The built-in telemetry engine tracks:
+*   **Execution States**: Real-time tracking of `IDLE`, `TYPING`, `PAUSED`, and `ERROR` states.
+*   **Throughput Analytics**: Live calculation of WPM (Words Per Minute) based on character transmission frequency.
+*   **Engine Health**: Monitors Python process CPU/Memory usage to ensure the typing daemon remains responsive.
+
+### ⌨️ Advanced Text Processing
+Neural Bridge handles complex text scenarios that basic auto-typers fail at:
+*   **Special Character Mapping**: Full support for symbols, emojis, and non-standard ASCII characters.
+*   **Intelligent Pacing**: Mimics human-like typing speeds and pauses to bypass basic bot-detection algorithms.
+*   **Buffer Management**: Large text blocks are automatically chunked to prevent OS-level buffer overflows during long transmissions.
