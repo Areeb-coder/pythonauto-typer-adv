@@ -1,0 +1,234 @@
+{
+  "E:\\Projects\\PythonAuto Typer\\apps\\backend\\src\\database.ts": {
+    "mtime": 1778397581991.799,
+    "hash": "fad3b4e2d3ed305029f27e0d2444c73a"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\backend\\src\\index.ts": {
+    "mtime": 1778400130843.1929,
+    "hash": "1f26b87ef9d71c56c8343f0f560aeb77"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\backend\\src\\managers\\HealthSupervisor.ts": {
+    "mtime": 1778396217006.074,
+    "hash": "b0510b8440be8fd97ad450a1ab2912dd"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\backend\\src\\managers\\LoggingManager.ts": {
+    "mtime": 1778398178777.4263,
+    "hash": "23aed76c7d388fe710a641ad40ac7299"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\backend\\src\\managers\\PairingManager.ts": {
+    "mtime": 1778397774711.745,
+    "hash": "ade98c5572653ef2c209da9baded196a"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\backend\\src\\managers\\ServiceManager.ts": {
+    "mtime": 1778398668797.8787,
+    "hash": "366264531535f4c4c74ba6f93b878089"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\backend\\src\\managers\\SettingsManager.ts": {
+    "mtime": 1778397764516.512,
+    "hash": "529c19dd475e8808713562db1d382670"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\backend\\src\\managers\\StartupManager.ts": {
+    "mtime": 1778398275958.2131,
+    "hash": "b324f863dc426514590796cd39bf9094"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\shared\\src\\index.ts": {
+    "mtime": 1778375469774.148,
+    "hash": "1ae1edbc8f00ffce0a23972c44b33f2c"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\typing-engine\\main.py": {
+    "mtime": 1778398803582.0435,
+    "hash": "5799d15685a8741a918417f44617c781"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\eslint.config.mjs": {
+    "mtime": 1778375277273.4226,
+    "hash": "dfa1f5f6a7037bf39dc510f30b180002"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\next-env.d.ts": {
+    "mtime": 1778376352511.5962,
+    "hash": "d0f8375ae1199dc7acd3977fc33b78b8"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\next.config.ts": {
+    "mtime": 1778376990350.8435,
+    "hash": "0a4218d0a54e49e4368e9a1a0199d440"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\postcss.config.mjs": {
+    "mtime": 1778375277365.35,
+    "hash": "239f3ebf717465dc636818a1a619398d"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\controller\\page.tsx": {
+    "mtime": 1778400063341.1257,
+    "hash": "217314d900e3a691a2d433a01fd2b275"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\dashboard\\ai\\page.tsx": {
+    "mtime": 1778375700572.7205,
+    "hash": "a9fa19ba3e2134752a2b3218170fd6cb"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\dashboard\\analytics\\page.tsx": {
+    "mtime": 1778379120316.9758,
+    "hash": "85777c3e0f76f3fb57c13f0094f16ff1"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\dashboard\\console\\page.tsx": {
+    "mtime": 1778398689754.5742,
+    "hash": "5200ddccb9ce0a2e114112b3bcdd1dfe"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\dashboard\\devices\\page.tsx": {
+    "mtime": 1778396321248.4297,
+    "hash": "e36d92cf928e5f3b3b8ff3dfb079763a"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\dashboard\\layout.tsx": {
+    "mtime": 1778375607795.4373,
+    "hash": "05a200a9784a67ddd0ab600bb2c57545"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\dashboard\\macros\\page.tsx": {
+    "mtime": 1778375637302.683,
+    "hash": "d7b46080aa97e74c35c2a0f390e78606"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\dashboard\\page.tsx": {
+    "mtime": 1778400054909.6406,
+    "hash": "6e58fbe04ffd7673ad6b2b9c0b78af2d"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\dashboard\\security\\page.tsx": {
+    "mtime": 1778375715228.7305,
+    "hash": "7292fc4896f396d8e9fa6f4e45489b2f"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\layout.tsx": {
+    "mtime": 1778395355788.8298,
+    "hash": "2a73b2dc8db6d08868ef84545be8b663"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\page.tsx": {
+    "mtime": 1778395326323.8013,
+    "hash": "72637bf13491c8dc144324d9880bedcd"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\settings\\page.tsx": {
+    "mtime": 1778398684163.84,
+    "hash": "fd178cf0df2ac54e500228a521257770"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\app\\test-socket\\page.tsx": {
+    "mtime": 1778400105419.2722,
+    "hash": "ae2755453fcc53db375e34fb734a18c2"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\command\\command-menu.tsx": {
+    "mtime": 1778390814124.9802,
+    "hash": "18fcd674c1775b529f858e5847b81f6b"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\dashboard\\live-panel.tsx": {
+    "mtime": 1778395362253.8838,
+    "hash": "0f39c6c1d3c9c3069b5241918e4c6d16"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\dashboard\\quick-send-panel.tsx": {
+    "mtime": 1778400073509.2258,
+    "hash": "9dbd5a4a80c34c0d744c421d6dbb43fc"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\layout\\navbar.tsx": {
+    "mtime": 1778395315402.4482,
+    "hash": "e2c5799b93d1c3267d0fad4f64945396"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\providers\\socket-provider.tsx": {
+    "mtime": 1778400033603.3225,
+    "hash": "fcf4aa4d17702be29537d2a7cc201d18"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\sidebar.tsx": {
+    "mtime": 1778375598712.9983,
+    "hash": "536f3ed450db189f167821dfa49ed773"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\status\\websocket-indicator.tsx": {
+    "mtime": 1778379138818.4666,
+    "hash": "e97a79cd3e2042bc014804ef1711ff12"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\ui\\badge.tsx": {
+    "mtime": 1778378391241.7776,
+    "hash": "6a93aebdbf7b4c14116882efa405d38f"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\ui\\button.tsx": {
+    "mtime": 1778378377475.2468,
+    "hash": "73ed711456e73ae89d710b3e16b5bd2d"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\ui\\card.tsx": {
+    "mtime": 1778378384737.968,
+    "hash": "6510982dac0cf1f3ae53f780e82f9351"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\ui\\command.tsx": {
+    "mtime": 1778383015295.2854,
+    "hash": "ef321a07d3f3d09b799db4ad71e16bbb"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\ui\\dialog.tsx": {
+    "mtime": 1778376582347.7405,
+    "hash": "e01132db6e9067b7b8cc2e322fdd34ff"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\ui\\input-group.tsx": {
+    "mtime": 1778376582524.1763,
+    "hash": "750fe82601c39e80407e4b8d9f77a082"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\ui\\input.tsx": {
+    "mtime": 1778376581963.2546,
+    "hash": "2b0e9e810580f227dd255d9b78a83835"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\ui\\slider.tsx": {
+    "mtime": 1778376655170.2278,
+    "hash": "5345e0c724b2ee363ba117f5c5e3c7ec"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\ui\\switch.tsx": {
+    "mtime": 1778376655444.2383,
+    "hash": "5cc42175a3e9b6f20f1d48960bd55158"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\ui\\tabs.tsx": {
+    "mtime": 1778376655631.0078,
+    "hash": "485d47f9e6f866e564685e6584e1e747"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\components\\ui\\textarea.tsx": {
+    "mtime": 1778376582125.0984,
+    "hash": "d448d2a90e48542e51b93a1189127bf2"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\hooks\\use-socket.ts": {
+    "mtime": 1778390844452.5554,
+    "hash": "e0eacea3ca4ab6d5c21df5ca3da156fa"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\hooks\\useStore.ts": {
+    "mtime": 1778400043262.2034,
+    "hash": "1d60fa6467d6f0e69316af2ab224ee93"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\lib\\config.ts": {
+    "mtime": 1778399477314.083,
+    "hash": "198ea325561566c53f68d3d04dba6eec"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\src\\lib\\utils.ts": {
+    "mtime": 1778375536830.7354,
+    "hash": "5a6fd53fdcf2be529e9cc0b718fde352"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\typing-engine\\requirements.txt": {
+    "mtime": 1778375285200.7239,
+    "hash": "c8825a031c18843ac85c87764ad9ea83"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\AGENTS.md": {
+    "mtime": 1778375372582.0637,
+    "hash": "9e09241799026ac05be315a2f0b50055"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\CLAUDE.md": {
+    "mtime": 1778375372582.5864,
+    "hash": "5c27369b226fcf2be8a6cfe52224e767"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\README.md": {
+    "mtime": 1778375277219.8508,
+    "hash": "f15aaa42d5d299d091b1171097ea56ad"
+  },
+  "E:\\Projects\\PythonAuto Typer\\docker-compose.yml": {
+    "mtime": 1778375755772.6584,
+    "hash": "8c4607983139fd01a14526ae00e1174b"
+  },
+  "E:\\Projects\\PythonAuto Typer\\README.md": {
+    "mtime": 1778382827080.6284,
+    "hash": "5f27ea30e83e51b12f4986e9461a9c8e"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\public\\file.svg": {
+    "mtime": 1778375277383.4087,
+    "hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\public\\globe.svg": {
+    "mtime": 1778375277416.835,
+    "hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "E:\\Projects\\PythonAuto Typer\\apps\\web\\public\\window.svg": {
+    "mtime": 1778375277495.5986,
+    "hash": "a2760511c65806022ad20adf74370ff3"
+  }
+}

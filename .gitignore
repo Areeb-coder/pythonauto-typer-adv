@@ -41,9 +41,3 @@ logs/
 # System
 .DS_Store
 Thumbs.db
-
-# Project Specific
-graphify-out/
-.graphify/
-.agents/
-temp/
